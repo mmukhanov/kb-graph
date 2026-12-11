@@ -1,6 +1,9 @@
 name: Release
 
+# Run from the Actions tab ("Run workflow"), or push a tag.
+# The version comes from manifest.json; the tag and the release are created here.
 on:
+  workflow_dispatch:
   push:
     tags: ["*"]
 
@@ -17,9 +20,14 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npm run build
-      - name: Create release
+      - name: Create or update release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh release create "${GITHUB_REF_NAME}" main.js manifest.json styles.css \
-            --title "${GITHUB_REF_NAME}" --generate-notes
+          VERSION=$(node -p "require('./manifest.json').version")
+          if gh release view "$VERSION" >/dev/null 2>&1; then
+            gh release upload "$VERSION" main.js manifest.json styles.css --clobber
+          else
+            gh release create "$VERSION" main.js manifest.json styles.css \
+              --target "$GITHUB_SHA" --title "$VERSION" --generate-notes
+          fi
