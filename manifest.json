@@ -1,0 +1,10 @@
+{
+  "id": "kb-graph",
+  "name": "KB Graph",
+  "version": "0.2.0",
+  "minAppVersion": "1.4.0",
+  "description": "Interactive graph of your notes: parents, children, siblings and jumps from frontmatter and links. Create and link notes right in the graph.",
+  "author": "Mikhail Mukhanov",
+  "authorUrl": "https://github.com/mmukhanov",
+  "isDesktopOnly": false
+}

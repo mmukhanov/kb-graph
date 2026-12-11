@@ -1,0 +1,21 @@
+{
+  "typeColors": {
+    "Hub": "#e0b04f",
+    "Area": "#d98f5a",
+    "Project": "#4fa3e0",
+    "Feature": "#8f7ae6",
+    "Task": "#3fbf8f",
+    "Bug": "#e5534b",
+    "Decision": "#c77ad9",
+    "Person": "#5ac8d9",
+    "Meeting": "#9aa5b1"
+  },
+  "linkLabels": {
+    "Area>Project": "project",
+    "Project>Feature": "feature",
+    "Feature>Task": "task",
+    "Feature>Bug": "bug",
+    "Feature>Decision": "decision"
+  },
+  "homeNote": "Home"
+}

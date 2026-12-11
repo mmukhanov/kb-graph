@@ -1,0 +1,20 @@
+{
+  "name": "kb-graph",
+  "version": "0.2.0",
+  "description": "Interactive plex graph for Obsidian notes, driven by frontmatter properties and links.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit -p . && node esbuild.config.mjs",
+    "dev": "node esbuild.config.mjs --watch",
+    "demo": "node dev/build.mjs"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "js-yaml": "^5.6.0",
+    "@types/js-yaml": "^4.0.9",
+    "obsidian": "^1.16.0",
+    "typescript": "^7.0.2"
+  }
+}

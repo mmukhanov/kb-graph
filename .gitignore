@@ -1,0 +1,11 @@
+node_modules/
+main.js
+dev/bundle.js
+dev/demo.html
+example-vault/.obsidian/*
+!example-vault/.obsidian/plugins/
+example-vault/.obsidian/plugins/*
+!example-vault/.obsidian/plugins/kb-graph/
+example-vault/.obsidian/plugins/kb-graph/*
+!example-vault/.obsidian/plugins/kb-graph/data.json
+.DS_Store
